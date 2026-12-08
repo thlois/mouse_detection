@@ -1,0 +1,73 @@
+{
+  "version": "1.9",
+  "tag": "greece_v1.9_ens5_bipneg_corrected",
+  "trained": "2026-10-20 13:50",
+  "n_models": 5,
+  "combine": "mean",
+  "norm": "common",
+  "hard_neg_frac": 0.25,
+  "bip_neg_frac": 0.25,
+  "best_val_auc": [
+    0.9681413646924456,
+    0.9676421487470095,
+    0.9705734305668448,
+    0.9694594053159131,
+    0.9696173675569504
+  ],
+  "data_file": "dataset_greece.npz",
+  "fingerprint": "28e9dae3ae94",
+  "n_clean": 4429,
+  "calib_median_logit": [
+    -2.594432830810547,
+    -2.620779037475586,
+    -3.0634641647338867,
+    -2.8426456451416016,
+    -2.7815513610839844
+  ],
+  "calib_scale_logit": [
+    1.6431867452144622,
+    1.7397631457090377,
+    1.6623174030303953,
+    1.7949032787322996,
+    1.6095581304073332
+  ],
+  "calib_n": 659,
+  "threshold_z_fpr5_cv": 1.9822205881360684,
+  "threshold_logit_fpr5_cv": 0.5359700514376099,
+  "score": "logit",
+  "fs": 20.0,
+  "frozen": {
+    "LOWPASS_HZ": 0.1,
+    "FS_LOW": 1.0,
+    "NOISE_START_S": 10.0,
+    "NOISE_GAP_S": 10.0,
+    "DEAD_RATIO": 0.02,
+    "EXCLUDE_STATIONS": [
+      "HA.LAKA"
+    ],
+    "P_REAL": 0.7,
+    "P_TYPE_II": 0.3,
+    "D_MIN": 10.0,
+    "D_MAX": 2000.0,
+    "ORIGIN_S": 300.0,
+    "VPVS": 1.78,
+    "LN_D_SIGMA": 0.5,
+    "WIDE_REL_ONSET": [
+      0.0,
+      40.0
+    ],
+    "WIDE_LOG10_D": [
+      1.0,
+      3.3010299956639813
+    ],
+    "WIDE_INCL": [
+      -45.0,
+      45.0
+    ],
+    "EPOCHS": 35,
+    "LR": 0.001,
+    "TRAIN_SIZE": 2000,
+    "BATCH_SIZE": 32,
+    "SEED": 42
+  }
+}
