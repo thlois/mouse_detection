@@ -18,6 +18,7 @@ The classifier is an ensemble of five one-dimensional convolutional neural netwo
 | `data/disturbance_parameters.csv` | Parameters of the fitted real disturbances (onset, direction, amplitude), used to create the training examples |
 | `data/record_paz.pkl` | Instrument responses (poles and zeros) of the records |
 | `data/events_stations.csv` | Earthquakes and stations of the records used in the study |
+| `data/disturbed_records.csv`, `.xlsx` | Catalog of the 1601 records labelled as disturbed (earthquake, station, epicentral distance and type of disturbance) |
 | `LICENSE` | MIT License |
 
 The waveform data set itself (`data/dataset.npz`) is not included. It is available from the authors upon request. The waveforms and instrument responses were obtained from the FDSN web services of the National Observatory of Athens (see the paper).
